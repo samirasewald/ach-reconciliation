@@ -1,0 +1,23 @@
+{
+  "window_days": 3,
+  "ledger_records": 1000,
+  "bank_records": 1005,
+  "matched_traces": 940,
+  "exception_traces": 75,
+  "ledger_match_rate_pct": 94.0,
+  "status_counts": {
+    "AMOUNT_MISMATCH": 20,
+    "BANK_ONLY": 15,
+    "DATE_MISMATCH": 10,
+    "DUPLICATE_TRACE": 10,
+    "LEDGER_ONLY": 20,
+    "MATCHED": 940
+  },
+  "matched_cents": 96098953,
+  "ledger_total_cents": 102391284,
+  "bank_total_cents": 102958374,
+  "net_variance_cents": 567090,
+  "exception_ledger_cents": 6292331,
+  "exception_bank_cents": 6859421,
+  "controls_passed": true
+}
